@@ -1,0 +1,4 @@
+*.lock
+notifications.jsonl
+notify-watermark
+scan-error-hash

@@ -1,0 +1,9 @@
+{
+  "name": "task-ledger",
+  "version": "0.1.0",
+  "description": "Unclosed-dispatch reminders: register who/what/deadline at dispatch, get chased/reassignable/overdue notifications until delivery closes the loop",
+  "bin": { "task-ledger": "task-ledger.js" },
+  "scripts": { "test": "node task-ledger.js --self-test" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
